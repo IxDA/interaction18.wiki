@@ -1,3 +1,7 @@
+## Deployment
+
+* Deployment done by Deploybot
+* We had a Bot to allow non-technical people to trigger a deploy from Basecamp Campfire.
 
 * This bot 🤖 was hosted on google script.
 * A payload was sent from basecamp to trigger the deployment on development (by default) or on master.
